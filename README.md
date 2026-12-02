@@ -194,4 +194,4 @@ Für die 6-h-Aktualisierung einen Deploy-Hook anlegen und per GitHub-Action-Cron
 
 ## Easter Egg
 
-↑ ↑ ↓ ↓ ← → ← → B A, oder 3× schnell aufs Logo klicken.
+↑ ↑ ↓ ↓ ← → ← → B A. Ein Klick aufs Logo scrollt nach oben und dreht das Blatt.

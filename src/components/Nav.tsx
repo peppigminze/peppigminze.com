@@ -19,11 +19,10 @@ function Clock() {
   );
 }
 
-export default function Nav({ onLogoEgg }: { onLogoEgg: () => void }) {
+export default function Nav() {
   const { t, lang, setLang } = useI18n();
   const [scrolled, setScrolled] = useState(false);
   const logo = useRef<HTMLAnchorElement>(null);
-  const clicks = useRef<number[]>([]);
 
   useEffect(() => {
     const on = () => setScrolled(window.scrollY > 24);
@@ -32,18 +31,12 @@ export default function Nav({ onLogoEgg }: { onLogoEgg: () => void }) {
     return () => window.removeEventListener('scroll', on);
   }, []);
 
-  /** Logo: Klick = nach oben + Blatt-Dreh; 3× schnell = Matrix-Regen (Easter Egg). */
+  /** Logo: Klick = nach oben + Blatt-Dreh. */
   const onLogo = (e: React.MouseEvent) => {
     e.preventDefault();
     scrollToTarget(0);
-    const now = Date.now();
-    clicks.current = [...clicks.current.filter((c) => now - c < 900), now];
     if (!prefersReducedMotion()) {
       gsap.fromTo(logo.current!.querySelector('svg'), { rotate: 0 }, { rotate: 360, duration: 0.8, ease: 'back.out(1.6)' });
-    }
-    if (clicks.current.length >= 3) {
-      clicks.current = [];
-      onLogoEgg();
     }
   };
 
