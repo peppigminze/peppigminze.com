@@ -98,7 +98,7 @@ export default function App() {
 
       {!booted && <BootIntro repoCount={data?.projects.length ?? null} onDone={finishBoot} />}
 
-      <Nav onLogoEgg={triggerEgg} />
+      <Nav />
 
       <main id="main" className="relative z-10">
         <Hero data={data} started={booted} />
