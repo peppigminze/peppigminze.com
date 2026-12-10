@@ -72,7 +72,11 @@
       "order": 2
     },
     "nachtschicht": {
-      "type": "game"
+      "type": "game",
+      "description": {
+        "de": "Idle-Heist: Tresore knacken, eine Crew anheuern und Beute machen, bevor die Sonne aufgeht.",
+        "en": "Idle heist: crack safes, hire a crew and make off with the loot before sunrise."
+      }
     },
     "stillewasser": {
       "type": "game"
@@ -86,6 +90,33 @@
       "order": 1,
       "title": "RAILBREAKER",
       "type": "game"
+    },
+    "lumen": {
+      "type": "game"
+    },
+    "funkstille": {
+      "title": "funkstille",
+      "description": {
+        "de": "Nonogramm-Puzzle: Funksprüche Pixel für Pixel entschlüsseln, mit Tagesrätsel.",
+        "en": "Nonogram puzzle: decode radio messages pixel by pixel, with a daily puzzle."
+      },
+      "type": "game"
+    },
+    "fingerfertig": {
+      "title": "fingerfertig",
+      "description": {
+        "de": "Party-Game für 2–4 an einem Gerät: ein Knopf pro Person, acht Mini-Duelle.",
+        "en": "Party game for 2–4 on one device: one button each, eight mini duels."
+      },
+      "type": "game"
+    },
+    "anpfiff": {
+      "title": "anpfiff",
+      "description": {
+        "de": "Faire Teams, Spielplan, Live-Tabelle und Spieluhr – fürs Training und Turniere.",
+        "en": "Fair teams, schedule, live table and match clock – for training and tournaments."
+      },
+      "type": "tool"
     }
   }
 }
