@@ -15,7 +15,7 @@ export default function Footer({ data }: { data: RepoData | null }) {
         <p className="mono text-[11.5px] text-ink-faint">{t('footer.built')}</p>
         <p className="mono text-[11.5px] text-ink-faint">
           {data ? `build ${formatDate(data.generatedAt, lang)}` : ''}
-          <span className="ml-3 hidden text-ink-faint/70 sm:inline" title="Easter Egg">
+          <span className="ml-3 hidden text-ink-faint sm:inline" title="Easter Egg">
             {t('footer.egg')}
           </span>
         </p>

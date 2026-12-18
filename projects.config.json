@@ -40,11 +40,19 @@
     },
     "loopstorm": {
       "title": "LOOPSTORM",
-      "type": "game"
+      "type": "game",
+      "description": {
+        "de": "Du bist ein Komet: Kreuze deinen Schweif, und alles in der Schleife explodiert. Action-Roguelite mit kurzen Runden.",
+        "en": "You are a comet: cross your own tail and everything inside the loop explodes. Action roguelite with short runs."
+      }
     },
     "lampenfieber": {
       "title": "Lampenfieber",
-      "type": "game"
+      "type": "game",
+      "description": {
+        "de": "Schattentheater in fünf Akten: Du hast nur eine Laterne. Schaden machen allein die Schatten der Hindernisse.",
+        "en": "A shadow play in five acts: all you have is a lantern. Only the shadows cast by obstacles do damage."
+      }
     },
     "parcour-obby": {
       "hidden": true
@@ -64,22 +72,38 @@
       "hidden": true
     },
     "kronenschlacht": {
-      "type": "game"
+      "type": "game",
+      "title": "Kronenschlacht",
+      "description": {
+        "de": "Echtzeit-Kartenduell gegen die KI: Karten ausspielen, Türme stürzen, die Krone holen. Läuft auch offline.",
+        "en": "Real-time card duel against the AI: play cards, topple towers, take the crown. Works offline too."
+      }
     },
     "mirrorfall": {
       "type": "game",
       "featured": true,
-      "order": 2
+      "order": 2,
+      "title": "MIRRORFALL",
+      "description": {
+        "de": "Zeitschleifen-Heist: 30 Sekunden pro Durchlauf, dann spult die Zeit zurück und dein früheres Ich hilft als Geist mit.",
+        "en": "Time-loop heist: 30 seconds per run, then time rewinds and your past self helps out as a ghost."
+      }
     },
     "nachtschicht": {
       "type": "game",
       "description": {
         "de": "Idle-Heist: Tresore knacken, eine Crew anheuern und Beute machen, bevor die Sonne aufgeht.",
         "en": "Idle heist: crack safes, hire a crew and make off with the loot before sunrise."
-      }
+      },
+      "title": "Nachtschicht"
     },
     "stillewasser": {
-      "type": "game"
+      "type": "game",
+      "title": "Stille Wasser",
+      "description": {
+        "de": "Taktik-Roguelite: Du wirfst Steine in einen nächtlichen Teich. Schaden entsteht nur, wo sich die Wellen treffen.",
+        "en": "Tactics roguelite: throw stones into a moonlit pond. Damage only happens where the ripples meet."
+      }
     },
     "beispiel-verstecktes-repo": {
       "_hinweis": "So blendest du ein Repo komplett aus:",
@@ -89,10 +113,19 @@
       "featured": true,
       "order": 1,
       "title": "RAILBREAKER",
-      "type": "game"
+      "type": "game",
+      "description": {
+        "de": "3D-Movement-Shooter im Browser: Sliden, Grinden, Schiessen. Grafik und Sound entstehen komplett im Code.",
+        "en": "3D movement shooter in the browser: slide, grind, shoot. Graphics and sound are generated entirely in code."
+      }
     },
     "lumen": {
-      "type": "game"
+      "type": "game",
+      "title": "LUMEN",
+      "description": {
+        "de": "Arena-Roguelite (englisch): Du schiesst nicht, du bist das Projektil. Dashe durch Gegner und kette die Kills.",
+        "en": "Arena roguelite: you don’t shoot, you are the projectile. Dash through enemies and chain the kills."
+      }
     },
     "funkstille": {
       "title": "funkstille",
@@ -117,6 +150,30 @@
         "en": "Fair teams, schedule, live table and match clock – for training and tournaments."
       },
       "type": "tool"
+    },
+    "nexus": {
+      "title": "NEXUS",
+      "type": "app",
+      "description": {
+        "de": "Dein Leben als 3D-Netz: Projekte, Ideen und Pläne als leuchtende Knoten. Eigene Netze bauen, importieren und wechseln.",
+        "en": "Your life as a 3D network: projects, ideas and plans as glowing nodes. Build, import and switch between your own networks."
+      }
+    },
+    "phishguard": {
+      "title": "PhishGuard",
+      "type": "game",
+      "description": {
+        "de": "Phishing-Trainer für Schweizer KMU und Lernende: echte Tricks in Mails, SMS und Anrufen erkennen. Reine Simulation, versendet nichts.",
+        "en": "Phishing trainer for Swiss SMEs and learners: spot real tricks in emails, texts and calls. Pure simulation, sends nothing."
+      }
+    },
+    "PMAim": {
+      "title": "PMAim",
+      "type": "app",
+      "description": {
+        "de": "Aimtrainer im Browser: Gridshot, Flick, Tracking und Reaktionstest, mit Valorant-Sensitivität und eigenem Fadenkreuz.",
+        "en": "Browser aim trainer: gridshot, flick, tracking and a reaction test, with Valorant sensitivity and a custom crosshair."
+      }
     }
   }
 }

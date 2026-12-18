@@ -8,7 +8,7 @@ export default {
         mint: { DEFAULT: '#3DFFB5', deep: '#00F5A0', dim: '#1E8A63' },
         cyan: { hud: '#3CD7FF' },
         violet: { hud: '#8B6CFF' },
-        ink: { DEFAULT: '#E4F5EE', muted: '#8AA39A', faint: '#56695F' },
+        ink: { DEFAULT: '#E4F5EE', muted: '#8AA39A', faint: '#7A9086' },
       },
       fontFamily: {
         display: ['"Sora Variable"', 'Sora', 'ui-sans-serif', 'system-ui', 'sans-serif'],
