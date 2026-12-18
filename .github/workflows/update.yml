@@ -47,6 +47,9 @@ jobs:
         run: node scripts/screenshots.mjs
         continue-on-error: true
 
+      - name: Sitemap-Datum auf heute setzen
+        run: sed -i "s#<lastmod>[^<]*</lastmod>#<lastmod>$(date -u +%F)</lastmod>#" public/sitemap.xml
+
       - name: Build
         run: npm run build
 
