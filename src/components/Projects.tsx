@@ -108,6 +108,7 @@ export default function Projects({ data, error, onOpen }: { data: RepoData | nul
     const grid = gridRef.current;
     if (!grid) return;
     const cards = Array.from(grid.querySelectorAll<HTMLElement>('.card'));
+    if (!cards.length) return;
     if (prefersReducedMotion()) {
       gsap.set(cards, { opacity: 1 });
       return;
