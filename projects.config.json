@@ -55,6 +55,15 @@
         "en": "A shadow play in five acts: all you have is a lantern. Only the shadows cast by obstacles do damage."
       }
     },
+    "push-up": {
+      "title": "Liegestütz-Jahr",
+      "description": {
+        "de": "Jeden Tag ein Liegestütz mehr, bis 365. Die Handykamera zählt mit, mit Rangliste und Freunden.",
+        "en": "One more push-up every day, up to 365. Your phone camera counts, with a leaderboard and friends."
+      },
+      "type": "app",
+      "subdomain": "pushup"
+    },
     "push-up-erinnerungen": {
       "hidden": true
     },
