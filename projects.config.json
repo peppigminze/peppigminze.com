@@ -4,6 +4,7 @@
     "user": "peppigminze",
     "domain": "peppigminze.com",
     "excludeForks": true,
+    "requirePages": true,
     "exclude": [
       "peppigminze.com"
     ]
@@ -54,6 +55,9 @@
         "en": "A shadow play in five acts: all you have is a lantern. Only the shadows cast by obstacles do damage."
       }
     },
+    "push-up-erinnerungen": {
+      "hidden": true
+    },
     "parcour-obby": {
       "hidden": true
     },
@@ -65,6 +69,7 @@
       },
       "type": "tool",
       "subdomain": false,
+      "showWithoutPages": true,
       "featured": true,
       "order": 4
     },

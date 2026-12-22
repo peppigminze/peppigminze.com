@@ -35,7 +35,7 @@ Ohne Token funktioniert `npm run data` auch, aber nur mit 60 API-Anfragen pro St
 ```
 GitHub Action (Push / alle 6 h / manuell)
   └─ scripts/fetch-repos.mjs      → GitHub API mit Token (serverseitig!)
-       • alle öffentlichen Repos, ohne Forks und ohne dieses Hub-Repo
+       • alle öffentlichen Repos mit GitHub Pages, ohne Forks und ohne dieses Hub-Repo
        • Sprachen, Commit-Anzahl, README-Auszug
        • Vorschaubild aus dem Repo (preview.png, assets/cover.*, og-image.* …) → WebP
        • Live-Check: <repo>.peppigminze.com → Homepage-Feld → <user>.github.io/<repo>/
@@ -78,8 +78,11 @@ Schlüssel ist der **exakte Repo-Name**. Alle Felder sind optional.
 | `preview` | `"/previews/eigenes.webp"` | eigenes Vorschaubild (Datei in `public/previews/`) |
 | `status` | `"live"` | Status erzwingen |
 | `hidden` | `true` | Repo komplett ausblenden |
+| `showWithoutPages` | `true` | Repo trotz fehlender GitHub Pages zeigen (z. B. Cypher) |
 
-In `settings` stehen `user`, `domain`, `excludeForks` und `exclude` (Liste ausgeschlossener Repos).
+In `settings` stehen `user`, `domain`, `excludeForks`, `requirePages` und `exclude` (Liste ausgeschlossener Repos).
+
+Mit `requirePages: true` erscheint ein Repo erst, wenn GitHub Pages aktiv ist. Neue Apps kommen so beim nächsten Lauf (spätestens nach 6 h) von selbst auf den Hub, Hilfs-Repos bleiben draussen.
 
 Nach einer Änderung: committen und pushen. Die Action baut neu.
 

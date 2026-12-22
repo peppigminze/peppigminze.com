@@ -158,6 +158,8 @@ async function main() {
 
   const repos = filterRepos(raw, config);
   log(`${raw.length} repos, ${repos.length} after filter`);
+  const skipped = raw.filter((r) => !repos.includes(r)).map((r) => r.name);
+  if (skipped.length) log(`not listed: ${skipped.join(', ')}`);
 
   const projects = [];
   for (const repo of repos) {

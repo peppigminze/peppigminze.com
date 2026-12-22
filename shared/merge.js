@@ -89,7 +89,10 @@ export function mergeProject(repo, config, extra = {}) {
   };
 }
 
-/** Filtert Forks, ausgeschlossene und versteckte Repos. */
+/**
+ * Filtert Forks, ausgeschlossene, versteckte und private Repos.
+ * Mit settings.requirePages auch alle ohne GitHub Pages, ausser "showWithoutPages": true beim Projekt.
+ */
 export function filterRepos(repos, config) {
   const s = config.settings || {};
   const exclude = new Set((s.exclude || []).map((x) => x.toLowerCase()));
@@ -98,6 +101,7 @@ export function filterRepos(repos, config) {
     if (exclude.has(String(r.name).toLowerCase())) return false;
     if (config.projects?.[r.name]?.hidden) return false;
     if (r.private) return false;
+    if (s.requirePages && !r.has_pages && !config.projects?.[r.name]?.showWithoutPages) return false;
     return true;
   });
 }
